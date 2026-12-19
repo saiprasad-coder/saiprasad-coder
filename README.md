@@ -1,186 +1,136 @@
-# 👋 Hi, I'm Sai Prasad M.
+<div align="center">
 
-### B.Tech Artificial Intelligence & Data Science Student | Aspiring Software Engineer | AI & ML Enthusiast
+# 👋 Hi, I'm Sai Prasad M
 
-Building practical software applications and exploring how Artificial Intelligence can solve real-world problems.
+### Aspiring Software Engineer | B.Tech AI & Data Science (Batch 2028)
 
-<p align="left">
-  <a href="https://github.com/saiprasad-coder">
-    <img src="https://img.shields.io/badge/GitHub-saiprasad--coder-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Data%20Science-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-success?style=for-the-badge" />
-</p>
+*Building practical projects in AI, backend and full-stack development.*
 
----
+<a href="https://github.com/saiprasad-coder"><img src="https://img.shields.io/badge/GitHub-saiprasad--coder-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="[YOUR_LINKEDIN_URL]"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:[YOUR_PROFESSIONAL_EMAIL]"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-## 👨‍💻 About Me
+<img src="https://komarev.com/ghpvc/?username=saiprasad-coder&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
 
-I'm a B.Tech student specializing in **Artificial Intelligence and Data Science**, passionate about software development, problem-solving and intelligent applications.
-
-I enjoy transforming ideas into practical applications and continuously improving my technical skills through hands-on projects.
-
-- 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science.
-- 💻 Interested in Software Development, AI and Machine Learning.
-- ☕ Strengthening my Java programming skills.
-- 🧠 Practicing Data Structures and Algorithms.
-- 🗄️ Learning SQL and database management.
-- 🌐 Exploring backend and full-stack development.
-- 🚀 Building practical software and AI-based projects.
-- 🤝 Interested in hackathons and collaborative development.
-- 🎯 Aspiring to become a skilled software engineer.
+</div>
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🙋‍♂️ About Me
 
-### Programming Languages
+I'm a **B.Tech Artificial Intelligence and Data Science** student (Batch 2028) aiming to become a **Software Engineer**.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,js" />
-</p>
+- 💻 Strengthening my fundamentals with **Java and Data Structures & Algorithms**
+- 🐍 Working with **Python and SQL** for data and application development
+- ⚙️ Interested in **backend and full-stack development**
+- 🚀 Building practical projects and taking part in **hackathons**
+- 🤖 Exploring **AI and Machine Learning**
 
-### Frontend Development
+---
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
-</p>
+## 🛠️ Technical Skills
 
-### Backend & Database
+<div align="center">
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql" />
-</p>
+**Programming Languages**<br>
+<img src="https://skillicons.dev/icons?i=java,py,js" alt="Languages"/>
 
-### Tools & Platforms
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind" alt="Frontend"/>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+**Backend**<br>
+<img src="https://skillicons.dev/icons?i=fastapi,flask" alt="Backend"/>
+
+**Databases**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Databases"/>
+
+**Tools**<br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools"/>
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. 🤖 Synqora – Natural Language to SQL Analytics Assistant
+### 1. 🧠 Synqora: Natural Language to SQL Analytics Assistant
+[DESCRIPTION: 1-2 lines on what it does]
+- **Key features:** [FEATURES FROM YOUR CODE]
+- **Tech stack:** [STACK FROM YOUR CODE]
+- 🔗 [Repository](https://github.com/saiprasad-coder/[REPO-NAME])
 
-An AI-powered analytics assistant that converts natural-language questions into SQL queries using a semantic layer to interpret business terminology.
+### 2. 📚 BIS SmartGuide: AI-Based Standards Assistance System
+[DESCRIPTION]
+- **Key features:** [FEATURES]
+- **Tech stack:** [STACK]
+- 🔗 [Repository](https://github.com/saiprasad-coder/[REPO-NAME])
 
-**Key Features**
-- Natural-language question processing.
-- SQL query generation.
-- Semantic layer for business terminology.
-- Database analytics assistance.
+### 3. 🌾 AI Smart Crop Advisory System
+[DESCRIPTION]
+- **Key features:** [FEATURES]
+- **Tech stack:** [STACK]
+- 🔗 [Repository](https://github.com/saiprasad-coder/[REPO-NAME])
 
-**Technologies:** Python, SQL, FastAPI, LLM.
-
-🔗 [View Synqora Repository](https://github.com/saiprasad-coder/Syngora)
-
----
-
-### 2. 📘 BIS SmartGuide – AI-Based Standards Assistance System
-
-An AI-based application designed to help users explore BIS regulations and understand standards and compliance information.
-
-**Key Features**
-- BIS standards exploration.
-- Regulatory information retrieval.
-- Simplified compliance information.
-- AI-assisted standards guidance.
-
-🔗 [View BIS SmartGuide Repository](https://github.com/saiprasad-coder/BIS-SMARTGUIDE)
-
----
-
-### 3. 🌱 AI Smart Crop Advisory System
-
-An AI-powered agricultural advisory application designed to help small and marginal farmers make informed farming decisions.
-
-**Key Features**
-- Crop recommendations.
-- Irrigation recommendations.
-- Fertilizer recommendations.
-- Weather-based insights.
-- Explainable AI recommendations.
-- Farmer dashboard and history.
-
-**Proposed Technologies:** React, Python, FastAPI, PostgreSQL, Machine Learning.
-
-🔗 [Explore My Repositories](https://github.com/saiprasad-coder?tab=repositories)
-
----
-
-### 4. 📅 Event Planning Made Easy
-
-A software application designed to simplify event planning and management.
-
-**Key Features**
-- Event planning assistance.
-- Budget planning.
-- Task checklists.
-- Invitation planning.
-
-🔗 [Explore My Repositories](https://github.com/saiprasad-coder?tab=repositories)
-
----
+### 4. 🎉 Event Planning Made Easy
+[DESCRIPTION]
+- **Key features:** [FEATURES]
+- **Tech stack:** [STACK]
+- 🔗 [Repository](https://github.com/saiprasad-coder/[REPO-NAME])
 
 ### 5. 🔥 IoT Gas Leakage Detection System
-
-An IoT-based safety project using an MQ-6 gas sensor to detect gas leakage and provide real-time alerts.
-
-**Key Features**
-- Gas leakage detection.
-- MQ-6 sensor integration.
-- Real-time alerts.
-- Safety monitoring.
+[DESCRIPTION]
+- **Key features:** [FEATURES]
+- **Tech stack:** [STACK]
+- 🔗 [Repository](https://github.com/saiprasad-coder/[REPO-NAME])
 
 ---
 
-## 📚 Currently Learning
+## 📖 Currently Learning
 
-- Java Programming.
-- Data Structures and Algorithms.
-- Object-Oriented Programming.
-- SQL and DBMS.
-- Python and Machine Learning.
-- Backend Development.
-- Problem-solving and software engineering fundamentals.
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![DSA](https://img.shields.io/badge/DSA-4CAF50?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![DBMS](https://img.shields.io/badge/DBMS-607D8B?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-9C27B0?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Backend](https://img.shields.io/badge/Backend%20Development-009688?style=for-the-badge)
+
+</div>
 
 ---
 
 ## 🏆 Achievements & Experience
 
-- 🥉 Nexathon Hackathon – Second Runner-Up / Third Prize.
-- 🚀 Smart India Hackathon – Participant.
-- 💻 NSIC – Full Stack Development Internship.
+- 🥉 **Nexathon Hackathon:** Third Prize (Second Runner-Up) [CONFIRM WORDING]
+- 🇮🇳 **Smart India Hackathon:** Participant
+- 💼 **NSIC:** Full Stack Development Internship
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=saiprasad-coder&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saiprasad-coder&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=saiprasad-coder&theme=tokyonight&hide_border=true" />
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=saiprasad-coder&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saiprasad-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=saiprasad-coder&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/saiprasad-coder">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saiprasad-coder)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL])
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[YOUR_PROFESSIONAL_EMAIL])
 
-<p align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-</p>
+⭐ Thanks for visiting. Open to internship and placement opportunities.
 
-<h3 align="center">Always Learning | Always Building | Always Improving 🚀</h3>
+</div>
